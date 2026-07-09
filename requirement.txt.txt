@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+plotly
+sqlalchemy
+sqlite3
+jupyter
+openpyxl
+scipy
